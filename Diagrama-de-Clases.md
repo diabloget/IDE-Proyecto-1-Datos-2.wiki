@@ -1,2 +1,2 @@
 ## Diagrama de Clases
-![Diagrama de Clases](https://cdn.discordapp.com/attachments/589219701696102405/843151297934786580/Untitled.png)
+![Diagrama de Clases](https://cdn.discordapp.com/attachments/600486012023472151/843176133481463839/main_8cpp__incl.png)
