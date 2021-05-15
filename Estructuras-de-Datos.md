@@ -1,0 +1,2 @@
+## Buffer   
+Aunque bien el Buffer corresponde al Malloc de la memoria, este en sí tiene un index y corresponde a un array, es decir, si añadimos un entero, los primeros cuatro digitos (buffer[0] - buffer[3]) corresponden a dicho entero. 
