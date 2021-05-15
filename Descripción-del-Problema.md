@@ -1,0 +1,3 @@
+# C! Programming Language
+
+Consiste en crear un IDE para un nuevo lenguaje llamado C!, el cual es interpretado y se ejecuta en modo Debug desde el mismo IDE. Dicho lenguaje almacena la memoria a través de sockets, enviando cada variable en formato Json para que el servidor pueda agregarla a la memoria. Del lado del servidor, se genera un buffer con una cantidad de 0s equivalente a 10mb en bytes, lo cual permite añadir el valor de cada variable a dicho buffer segun su tipo y tamaño. Una vez se actualiza el scope en el lenguaje, el Garbage Collector elimina las variables que están en scopes fuera de uso y prepara el buffer para reutilizar la memoria que se desocupó.
